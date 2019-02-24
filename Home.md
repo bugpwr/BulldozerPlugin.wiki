@@ -6,5 +6,7 @@ This may be used to automate the production.
 
 Warning!! This has great potential to damage your printer. Use only if there's no other choice..
 
-Instructions here: https://www.youtube.com/watch?v=XqR-0DKb9Ds
+To install, copy the Bulldozer.py file under [cura directory]\plugins\PostProcessingPlugin\scripts.
+
+Video instructions here: https://www.youtube.com/watch?v=XqR-0DKb9Ds
 
